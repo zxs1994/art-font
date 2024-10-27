@@ -1,0 +1,27 @@
+/* 
+此文件为开发者工具生成，生成时间: 2024/10/27上午4:52:48
+使用方法：
+在 index.wxss 文件末尾引入样式
+```
+@import "./index-wxa-auto-dark.wxss";
+```
+ */
+
+@media (prefers-color-scheme: dark) {
+  .input-box {
+    border-color: #555555;
+  }
+
+  .zh-box {
+    background-color: #242424;
+  }
+
+  .item-scroll {
+    border-color: #555555;
+    /* background: #1A1A1A; */
+  }
+
+  .item-box {
+    border-color: #555555;
+  }
+}

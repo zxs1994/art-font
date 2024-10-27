@@ -1,0 +1,32 @@
+<!--index.wxml-->
+
+<view class="container">
+  <view class="input-container">
+    <textarea
+      value="{{text}}"
+      show-confirm-bar="false"
+      class="weui-input input-box"
+      placeholder="请输入你想转换的文字"
+      bindinput="onInputChange"
+      bindfocus="handleTextareaFocus" 
+      maxlength="-1"
+    ></textarea>
+    <view class="{{zhShow ? 'zhShow' : ''}} zh-box" wx:if="{{zh}}">{{zh}}</view>
+  </view>
+
+  <view class="output-container">
+    <!-- <view class="output-title">转换结果：</view> -->
+    <scroll-view scroll-y class="item-scroll" wx:if="{{text}}">
+      <view
+        class="item-box"
+        wx:for="{{replacedText}}"
+        wx:key="index"
+        bindtap="copyText"
+        data-index="{{index}}"
+      >
+        <text style="word-break: break-all;" decode="true">{{item}}</text>
+        <!-- <image  src="../../img/copy.png" style="width: 50rpx;" mode="widthFix"/> -->
+      </view>
+    </scroll-view>
+  </view>
+</view>

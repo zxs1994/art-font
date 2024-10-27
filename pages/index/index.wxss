@@ -1,0 +1,71 @@
+/**index.wxss**/
+.container {
+  padding: 20rpx;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.input-container {
+  margin-bottom: 20rpx;
+  position: relative;
+  overflow: hidden;
+}
+
+.input-box {
+  width: 100%;
+  padding: 20rpx;
+  font-size: 32rpx;
+  border: 1px solid #ddd;
+  border-radius: 10rpx;
+  box-sizing: border-box;
+  height: 200rpx;
+}
+.zh-box {
+  position: absolute;
+  bottom: 0px;
+  transform: translateY(100%);
+  left: 1px;
+  width: calc(100% - 2px);
+  padding: 20rpx;
+  background-color: #f2f2f2;
+  border-radius: 0 0 10rpx 10rpx;
+  font-size: 12px;
+  transition: all 0.5s;
+}
+.zhShow {
+  bottom: 1px;
+  transform: translateY(0);
+}
+.output-container {
+  margin-top: 20rpx;
+}
+
+.output-title {
+  font-size: 26rpx;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.item-scroll {
+  max-height: calc(100vh - 240rpx - env(safe-area-inset-bottom));
+  overflow-y: scroll;
+  border: 1px solid #ddd;
+  border-radius: 10rpx;
+}
+
+.item-box {
+  padding: 20rpx;
+  font-size: 36rpx;
+  border-bottom: 1px solid #f2f2f2;
+  display: flex;
+  justify-content: space-between;
+}
+
+image {
+  flex-shrink: 0;
+}
+
+.item-box:last-child {
+  border-bottom: none;
+}
+
+@import './index-wxa-auto-dark.wxss';
