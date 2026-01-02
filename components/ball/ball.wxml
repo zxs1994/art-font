@@ -1,0 +1,8 @@
+<!--components/ball.wxml-->
+<view class="char-box">
+  <view class="sphere">
+    <view wx:for="{{characters}}" wx:key="index" class="char" style="{{ transforms[index] }}">
+      {{item}}
+    </view>
+  </view>
+</view>

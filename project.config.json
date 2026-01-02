@@ -26,7 +26,8 @@
       "disablePlugins": [],
       "outputPath": ""
     },
-    "minifyWXSS": true
+    "minifyWXSS": true,
+    "compileWorklet": false
   },
   "condition": {},
   "editorSetting": {

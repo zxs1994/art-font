@@ -1,6 +1,7 @@
 {
   "usingComponents": {
-    
+    "navigation-bar": "../../components/navigation-bar/navigation-bar",
+    "bail": "../../components/ball/ball"
   },
   "enablePullDownRefresh": true
 }

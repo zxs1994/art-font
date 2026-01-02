@@ -1,35 +1,41 @@
 /**index.wxss**/
+
 .container {
   padding: 20rpx;
-  padding-bottom: env(safe-area-inset-bottom);
+  padding-bottom: max(40rpx, env(safe-area-inset-bottom));
 }
 
 .input-container {
-  margin-bottom: 20rpx;
   position: relative;
   overflow: hidden;
+  margin-bottom: 20rpx;
+  border: 1px solid #ddd;
+  border-radius: 10rpx;
 }
 
 .input-box {
   width: 100%;
   padding: 20rpx;
+  padding-bottom: 80rpx;
   font-size: 32rpx;
-  border: 1px solid #ddd;
-  border-radius: 10rpx;
   box-sizing: border-box;
   height: 200rpx;
 }
+
 .zh-box {
   position: absolute;
   bottom: 0px;
   transform: translateY(100%);
   left: 1px;
   width: calc(100% - 2px);
-  padding: 20rpx;
+  padding: 0 20rpx 0 20rpx;
+  height: 80rpx;
+  /* line-height: 40rpx; */
   background-color: #f2f2f2;
   border-radius: 0 0 10rpx 10rpx;
   font-size: 12px;
   transition: all 0.5s;
+  box-sizing: border-box;
 }
 .zhShow {
   bottom: 1px;
@@ -39,33 +45,88 @@
   margin-top: 20rpx;
 }
 
-.output-title {
+/* .output-title {
   font-size: 26rpx;
   color: #333;
   margin-bottom: 10rpx;
-}
+} */
 
 .item-scroll {
-  max-height: calc(100vh - 240rpx - env(safe-area-inset-bottom));
   overflow-y: scroll;
   border: 1px solid #ddd;
   border-radius: 10rpx;
+  box-sizing: border-box;
 }
 
 .item-box {
   padding: 20rpx;
   font-size: 36rpx;
-  border-bottom: 1px solid #f2f2f2;
+  border-bottom: 1px dashed #f2f2f2;
   display: flex;
   justify-content: space-between;
+  cursor: pointer;
 }
 
 image {
   flex-shrink: 0;
 }
 
-.item-box:last-child {
-  border-bottom: none;
+/* .item-box:last-child {
+
+} */
+
+/* @media (prefers-color-scheme: dark) { */
+  .input-container {
+    border-color: #555555;
+  }
+
+  .zh-box {
+    background-color: #242424;
+  }
+  .item-scroll {
+    border-color: #555555;
+    /* background: #1A1A1A; */
+  }
+
+  .item-box {
+    border-color: #555555;
+  }
+/* } */
+.luckBut {
+  /* height: 100%; */
+  padding: 10px;
+  margin-left: -10px;
+  font-size: 20px;
+  line-height: 20px;
+  display: flex;
+  align-items: center; 
+  justify-content: center;
+  transition: transform 0.2s;
+  animation: float 2s ease-in-out infinite;
 }
 
-@import './index-wxa-auto-dark.wxss';
+.text-hover {
+  color: #555555;
+}
+
+.rotate {
+  animation: spin 0.5s ease-in-out;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* 轻微上下浮动和缩放效果 */
+@keyframes float {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(0) scale(1.05);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}

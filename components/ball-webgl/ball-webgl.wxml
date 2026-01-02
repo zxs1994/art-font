@@ -1,0 +1,2 @@
+
+<canvas type="webgl" id="sphereCanvas" canvas-id="sphereCanvas" style="width: 300px; height: 300px;" />

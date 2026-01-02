@@ -16,72 +16,12 @@ export default [
     zh: '不作死就不会死，为什么非要试试呢？',
   },
   {
-    en: 'People mountain people sea.',
-    zh: '人山人海。',
-  },
-  {
-    en: 'One road go to dark.',
-    zh: '一条路走到黑。',
-  },
-  {
-    en: 'Long time no see!',
-    zh: '好久不见！',
-  },
-  {
-    en: 'Add oil!',
-    zh: '加油！',
-  },
-  {
-    en: 'Heart flower angry open.',
-    zh: '心花怒放。',
-  },
-  {
-    en: 'Eat full full, go home sleep!',
-    zh: '吃饱饱，回家睡！',
-  },
-  {
     en: 'You don’t understand my heart!',
     zh: '你不懂我的心！',
   },
   {
-    en: 'You ask I answer.',
-    zh: '你问我答。',
-  },
-  {
-    en: 'I help you, you help me, happy every family.',
-    zh: '我帮你，你帮我，大家庭和和美美。',
-  },
-  {
     en: 'No money, no honey.',
     zh: '没钱就没甜头。',
-  },
-  {
-    en: 'I jump, you jump.',
-    zh: '我跳你也跳。',
-  },
-  {
-    en: 'Left ear in, right ear out.',
-    zh: '左耳进，右耳出。',
-  },
-  {
-    en: 'Talk more mistake more.',
-    zh: '说多错多。',
-  },
-  {
-    en: 'Man no bad, woman no love.',
-    zh: '男人不坏，女人不爱。',
-  },
-  {
-    en: 'I only do my best, others let it be.',
-    zh: '尽人事，听天命。',
-  },
-  {
-    en: 'Small case!',
-    zh: '小事情！',
-  },
-  {
-    en: 'People are iron, rice is steel.',
-    zh: '人是铁，饭是钢。',
   },
   {
     en: 'Eye see heart open.',
@@ -90,10 +30,6 @@ export default [
   {
     en: 'One see one love.',
     zh: '一见钟情。',
-  },
-  {
-    en: 'Mind in Rome, but body in China.',
-    zh: '心在罗马，人在中国。',
   },
   {
     en: 'I didn’t believe in love until I met you.',
@@ -144,10 +80,6 @@ export default [
     zh: '你是我一生等待的人。'
   },
   {
-    en: 'I’d rather spend one moment holding you than a lifetime knowing I never could.',
-    zh: '我宁愿只拥有抱着你的那一瞬间，也不愿一生都没有。'
-  },
-  {
     en: 'When I’m with you, I feel like the luckiest person alive.',
     zh: '和你在一起时，我感觉自己是世界上最幸运的人。'
   },
@@ -162,10 +94,6 @@ export default [
   {
     en: 'Every day, I love you more than I did yesterday.',
     zh: '每一天，我都比昨天更爱你。'
-  },
-  {
-    en: 'My love for you is a journey; starting at forever and ending at never.',
-    zh: '我对你的爱是一段旅程，起点是永远，终点是从不。'
   },
   {
     en: 'If I know what love is, it’s because of you.',

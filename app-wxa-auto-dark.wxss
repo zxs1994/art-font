@@ -1,5 +1,5 @@
 /* 
-此文件为开发者工具生成，生成时间: 2024/10/27上午4:52:48
+此文件为开发者工具生成，生成时间: 2024/10/29上午1:40:12
 使用方法：
 在 app.wxss 文件末尾引入样式
 ```
@@ -7,12 +7,8 @@
 ```
  */
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
     :root {
-      
     }
-    page {
-      color: #fff;
-      background: #1A1A1A;
-    }
-}
+    
+} */

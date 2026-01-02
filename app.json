@@ -3,11 +3,19 @@
     "pages/index/index"
   ],
   "window": {
-    "navigationBarBackgroundColor": "#ffffff",
-    "navigationBarTitleText": "英文字体",
-    "navigationBarTextStyle": "black"
+    "navigationBarBackgroundColor": "#1c1c1c",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "Art font",
+
+    "backgroundColor": "#000000",
+    "navigationStyle": "custom"
   },
-  "darkmode":true,
+  "darkmode": true,
+  "rendererOptions":{
+    "skyline": {
+      "defaultDisplayBlock": true
+    }
+  },
   "style": "v2",
   "componentFramework": "glass-easel",
   "sitemapLocation": "sitemap.json",

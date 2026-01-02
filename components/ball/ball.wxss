@@ -1,0 +1,37 @@
+/* components/ball.wxss */
+.char-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 350px;
+  perspective: 350px;
+  /* overflow: hidden; */
+}
+
+.sphere {
+  width: 300px;
+  height: 300px;
+  position: relative;
+  will-change: transform;
+  transform-style: preserve-3d;
+  transform-origin: center center; /* 设定球体的中心旋转 */
+  animation: sphereRotation 30s linear infinite;
+}
+
+.char {
+  will-change: transform;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-size: 16px;
+}
+
+/* 球体围绕中心旋转 */
+@keyframes sphereRotation {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+}

@@ -1,32 +1,45 @@
 <!--index.wxml-->
-
+<navigation-bar back="{{false}}" wx:if="{{showNav}}">
+  <view slot="left"
+    class="luckBut {{ rotateClass }}"
+    bind:tap="gotoLuck" >
+    🍀
+  </view>
+  <view slot="center">Art font</view>
+</navigation-bar>
 <view class="container">
   <view class="input-container">
     <textarea
       value="{{text}}"
-      show-confirm-bar="false"
+      show-confirm-bar="{{false}}"
       class="weui-input input-box"
-      placeholder="请输入你想转换的文字"
-      bindinput="onInputChange"
+      placeholder="Enter the text you want to convert"
+      bindinput="onTextareaChange"
       bindfocus="handleTextareaFocus" 
       maxlength="-1"
     ></textarea>
-    <view class="{{zhShow ? 'zhShow' : ''}} zh-box" wx:if="{{zh}}">{{zh}}</view>
+    <input
+      placeholder="可以在这里输入翻译,分享后仍可见"
+      class="{{zhShow ? 'zhShow' : ''}} zh-box" 
+      value="{{zh}}"
+      bindinput="onInputChange" />
+    <!-- <button open-type="share">分享</button> -->
   </view>
 
   <view class="output-container">
-    <!-- <view class="output-title">转换结果：</view> -->
-    <scroll-view scroll-y class="item-scroll" wx:if="{{text}}">
+    <scroll-view scroll-y class="item-scroll" wx:if="{{text}}" type="list" style="{{scrollViewHeight}}">
       <view
         class="item-box"
         wx:for="{{replacedText}}"
         wx:key="index"
         bindtap="copyText"
         data-index="{{index}}"
+        hover-class="text-hover"
       >
-        <text style="word-break: break-all;" decode="true">{{item}}</text>
+        <view style="word-break: break-all; white-space: pre-line;" decode="true">{{item}}</view>
         <!-- <image  src="../../img/copy.png" style="width: 50rpx;" mode="widthFix"/> -->
       </view>
     </scroll-view>
+    <bail style="display: {{text ? 'none' : ''}}"></bail>
   </view>
 </view>

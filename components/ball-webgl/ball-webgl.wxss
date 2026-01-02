@@ -1,0 +1,5 @@
+
+.canvas {
+  width: 300px; /* 尝试手动设置宽高 */
+  height: 300px;
+}
